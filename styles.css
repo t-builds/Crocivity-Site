@@ -1,0 +1,81 @@
+body {
+  margin-top: 6em;
+  text-align: center;
+  font-family: "Lato", sans-serif;
+  font-weight: bold;
+
+  background: #283048; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #859398,
+    #283048
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #859398,
+    #283048
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+h1 {
+  color: #e952de;
+  font-size: 1.75rem;
+}
+
+p {
+  font-size: 1.25rem;
+  color: whitesmoke;
+}
+
+button {
+  width: 70px;
+  height: 70px;
+  border-radius: 60%;
+  margin-top: 1.5em;
+  border: none;
+  background-color: #db3a34;
+}
+
+button:hover {
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.9);
+  transition: 0.1s;
+}
+
+.fun {
+  background: #dc2424; /* fallback for old browsers */
+  background: -webkit-linear-gradient(
+    to right,
+    #4a569d,
+    #dc2424
+  ); /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(
+    to right,
+    #4a569d,
+    #dc2424
+  ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+@media (min-width: 320px) {
+  body {
+    margin-top: 7em;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  p {
+    font-size: 2rem;
+  }
+
+  button {
+    width: 100px;
+    height: 100px;
+    margin-top: 2.5em;
+  }
+}
